@@ -1,0 +1,5 @@
+:root{--panel:#d6cfa6;--plate:#f0edd9;--ink:#2a2710;--soft:#575128;--line:#a8a070;--on:#f8f6e8}
+.split{display:grid;gap:1.6rem var(--gap);margin-top:1.8rem}.in textarea{margin-top:.4rem;min-height:24rem}
+#out article{padding:1rem 1.1rem;border-top:1px solid var(--line)}#out{margin-top:1rem}#out:empty{border:0}#out section{margin-bottom:1.4rem}#out section h3{display:flex;gap:.6rem;align-items:center;margin-bottom:.6rem}
+#out .plate article:first-child{border-top:0}#out article b{display:block}#out article .where{font-size:.88rem;color:var(--soft)}#out p{margin-top:.25rem}#out details{margin-top:.5rem}#out summary{cursor:pointer;text-decoration:underline;text-underline-offset:.2em}#out pre{margin-top:.5rem}
+@media(min-width:64rem){.split{grid-template-columns:1fr 1fr}.in{position:sticky;top:1rem;align-self:start}.in textarea{height:calc(100vh - 13rem)}}

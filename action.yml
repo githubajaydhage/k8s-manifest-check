@@ -1,0 +1,16 @@
+name: Kubernetes manifest check
+description: Fails a pull request when a manifest has a problem that must be fixed first
+author: Ajay Dhage
+inputs:
+  files:
+    description: Files to check, separated by spaces
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        cd "$GITHUB_ACTION_PATH" && npm install --omit=dev --no-audit --no-fund --silent
+        cd "$GITHUB_WORKSPACE" && node "$GITHUB_ACTION_PATH/cli.mjs" $FILES
+      env:
+        FILES: ${{ inputs.files }}
