@@ -1,10 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kubernetes manifest check</title><meta name="description" content="Paste a Kubernetes manifest and see what will hurt in production, why, and how to fix it. Runs in your browser.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<link rel="icon" href="icon.svg"><link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="style.css"><script type="module" src="app.mjs"></script></head>
-<body><header class="top"><span>Kubernetes manifest check</span><nav><a href="https://github.com/githubajaydhage/k8s-manifest-check">Code</a><a href="https://ajaydhage.pages.dev">Ajay Dhage</a></nav></header>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="arch.css"><script type="module" src="app.mjs"></script><script type="module" src="arch.mjs"></script></head>
+<body><header class="top"><span>Kubernetes manifest check</span><nav><a href="#architecture">How it is built</a><a href="https://github.com/githubajaydhage/k8s-manifest-check">Code</a><a href="https://ajaydhage.pages.dev">Ajay Dhage</a></nav></header>
 <main><h1>What will hurt when this reaches production?</h1>
 <p>Paste a manifest, or the output of <code>helm template</code>. It is checked in your browser and never leaves it.</p>
 <div class="split"><div class="in"><label for="yaml">Your manifest</label><textarea id="yaml" rows="30" spellcheck="false"></textarea><div class="row"><button type="button" class="quiet" id="example">Load the example</button><button type="button" class="quiet" id="harden">Add the safe settings for me</button></div><p id="note" role="status"></p></div>
-<div><h2 id="verdict" aria-live="polite"></h2><div id="out"></div></div></div></main>
+<div><h2 id="verdict" aria-live="polite"></h2><div id="out"></div></div></div>
+<section id="architecture"></section></main>
 <footer><p>Also runs in a pipeline: <code>npx github:githubajaydhage/k8s-manifest-check deploy.yaml</code></p></footer></body></html>
